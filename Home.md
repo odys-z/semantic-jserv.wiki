@@ -7,7 +7,9 @@ Semantic.jserv, the lib, approximately like the protocol layer in SOAP, handling
 
 - semantic-DA
 
-A jar lib managing JDBC pooled connections that can be configured in config.xml. It's also can adding semantics handling plugins to handle semantics pattern.
+A jar lib managing JDBC pooled connections that can be configured in config.xml. 
+
+It's also can adding semantics handling plugins to handle semantics pattern . (All data structure handling go here?)
 
 - jclient
 * jclent/js
