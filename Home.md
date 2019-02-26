@@ -1,7 +1,22 @@
-![JSingleton not found](docs/imgs/JSingleton not found.png)Welcome to the semantic-jserv wiki!
+# Repository List
+- semantic-jserv
+A servlet lib (web app) facilitating CRUD data access, depending on semantic-DA
 
-![JSingleton not found](./docs/imgs/JSingleton not found.png)
+- semantic-DA
+A jar lib managing JDBC pooled connections that can be configured in config.xml. It's also can adding semantics handling plugins to handle semantics pattern.
 
-![JSingleton not found](../blob/master/docs/imgs/JSingleton not found.png)
+- jclient
+jclent/js
 
-![JSingleton not found](../../blob/master/docs/imgs/JSingleton not found.png)
+A js client that communicating with semantic-jserv. A Vue Js presentation layer also implemented.
+
+jclient/android
+
+
+jclient/android
+
+A java client that communicating with semantic-jserv, based on Gson currently.
+
+jclient/cs
+
+A cs client.
