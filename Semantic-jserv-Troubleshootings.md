@@ -25,6 +25,7 @@ and
  
 
 # ClassNotFoundException
+When starting jserv-sample, the demo server, depending classes are not found.
 
 ![JSingleton not found](https://github.com/odys-z/semantic-jserv/blob/master/docs/imgs/JSingleton%20not%20found.png)
 ![Html not found](https://raw.githubusercontent.com/odys-z/semantic-jserv/master/docs/imgs/Html%20not%20found.png)
