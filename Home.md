@@ -1,7 +1,9 @@
 # Repository List
 - semantic-jserv
 
-A servlet lib (web app) facilitating CRUD data access, depending on semantic-DA
+A servlet lib (web app) facilitating CRUD data access, depending on semantic-DA.
+
+Semantic.jserv, the lib, approximately like the protocol layer in SOAP, handling json and servlet request.
 
 - semantic-DA
 
