@@ -1,0 +1,13 @@
+# JDBC
+
+# ClassNotFoundException
+
+file:///home/ody/docs/git/repo/semantic-jserv/docs/imgs/JSingleton%20not%20found.png
+file:///home/ody/docs/git/repo/semantic-jserv/docs/imgs/Html%20not%20found.png
+
+This is probably the early version of semantic-jserv lib (semantic.jserv) is created as an web application and alwasys included in assemly as WAR even if the package method is changed to jar in semantic.jserv/pom.xml
+file:///home/ody/docs/git/repo/semantic-jserv/docs/imgs/jserv%20always%20as%20war.png
+
+If this happend, you may probably needing to export a jar file for deploy dependent web application.
+
+Use semantic.jserv/jserv-rt.jardesc (in Eclipse) to export the jar lib.
