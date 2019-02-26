@@ -35,4 +35,6 @@ This is probably the early version of semantic-jserv lib (semantic.jserv) is cre
 
 If this happend, you may probably needing to export a jar file for deploying dependent web application.
 
+Download semantic.jserv-x.x.x.jar from Maven or export one by yourself:
+
 Use semantic.jserv/jserv-rt.jardesc (double click in Eclipse) to export the jar lib.
