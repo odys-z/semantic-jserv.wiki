@@ -35,6 +35,22 @@ This is probably the early version of semantic-jserv lib (semantic.jserv) is cre
 
 If this happend, you may probably needing to export a jar file for deploying dependent web application.
 
-Download semantic.jserv-x.x.x.jar from Maven or export one by yourself:
+Download semantic.jserv-x.x.x.jar from Maven or export one by yourself.
 
+
+### solution
+1. use "provide" scope,
+see pom.xml/denpency semantic.jserv
+2. export semantic.jserv.jar and include in bulid path/exports
 Use semantic.jserv/jserv-rt.jardesc (double click in Eclipse) to export the jar lib.
+
+### references:
+- similar issue
+
+https://stackoverflow.com/questions/21237339/java-lang-classnotfoundexception-org-springframework-web-context-contextloaderl
+- maven scope
+
+https://stackoverflow.com/questions/26975818/what-is-scope-under-dependency-in-pom-xml-for
+- maven war dependency, there be be a better solution
+
+https://stackoverflow.com/questions/1769586/maven-war-dependency 
