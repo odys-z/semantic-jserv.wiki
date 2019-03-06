@@ -63,9 +63,9 @@ See similar report [
 see pom.xml/denpency semantic.jserv
 2. export semantic.jserv.jar and include in bulid path/exports
 Use semantic.jserv/jserv-rt.jardesc (double click in Eclipse) to export the jar lib.
-[jserv-sample sturcture](https://raw.githubusercontent.com/odys-z/semantic-jserv/master/docs/imgs/001-tut-jserv-sample.003.png)
+![jserv-sample sturcture](https://raw.githubusercontent.com/odys-z/semantic-jserv/master/docs/imgs/001-tut-jserv-sample.003.png)
 
-[error](https://raw.githubusercontent.com/odys-z/semantic-jserv/master/docs/imgs/002-jserv-trouble-jsontoken.png)
+![error](https://raw.githubusercontent.com/odys-z/semantic-jserv/master/docs/imgs/002-jserv-trouble-jsontoken.png)
 
 ### references:
 [1] similar issue
