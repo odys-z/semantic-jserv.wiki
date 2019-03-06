@@ -49,7 +49,9 @@ see [Maven Overlays](https://maven.apache.org/plugins/maven-war-plugin/overlays.
 
 3. export jar to jserv-sample/webroot/WEB-INF/lib
 
-With help of the tomcat plugin, export the jar lib to jserv-sample lib.
+With help of the tomcat plugin, export the jar lib to jserv-sample lib. In the author's workspace, this file is
+
+semantic.jserv/target/semantic.jserv.jar.
 
 Note: Don't user eclipse export jar. The exported jar won't work.
 
