@@ -39,6 +39,19 @@ Download semantic.jserv-x.x.x.jar from Maven or export one by yourself.
 
 
 ### solution
+Depend on WAR.
+
+1. package semantic.jserv to both jar and war.
+
+2. don't let jserv-sample denpends on semantic.jserv with property classifier == classes
+
+see [Maven Overlays](https://maven.apache.org/plugins/maven-war-plugin/overlays.html)
+
+3. export jar to jserv-sample/webroot/WEB-INF/lib
+
+With help of semantic.jserv/jserv-rt.jardesc (double click in Eclipse) export the jar lib to jserv-sample lib.
+
+================ deprecated 2019.3.6 ============================
 1. use "provide" scope,
 see pom.xml/denpency semantic.jserv
 2. export semantic.jserv.jar and include in bulid path/exports
