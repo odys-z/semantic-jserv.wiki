@@ -49,21 +49,39 @@ see [Maven Overlays](https://maven.apache.org/plugins/maven-war-plugin/overlays.
 
 3. export jar to jserv-sample/webroot/WEB-INF/lib
 
-With help of semantic.jserv/jserv-rt.jardesc (double click in Eclipse) export the jar lib to jserv-sample lib.
+With help of the tomcat plugin, export the jar lib to jserv-sample lib.
+
+Note: Don't user eclipse export jar. The exported jar won't work.
+
+Error:
+![]()
+
+See similar report [
 
 ================ deprecated 2019.3.6 ============================
 1. use "provide" scope,
 see pom.xml/denpency semantic.jserv
 2. export semantic.jserv.jar and include in bulid path/exports
 Use semantic.jserv/jserv-rt.jardesc (double click in Eclipse) to export the jar lib.
+[jserv-sample sturcture](https://raw.githubusercontent.com/odys-z/semantic-jserv/master/docs/imgs/001-tut-jserv-sample.003.png)
+
+[error](https://raw.githubusercontent.com/odys-z/semantic-jserv/master/docs/imgs/002-jserv-trouble-jsontoken.png)
 
 ### references:
-- similar issue
+[1] similar issue
 
 https://stackoverflow.com/questions/21237339/java-lang-classnotfoundexception-org-springframework-web-context-contextloaderl
-- maven scope
+[2] maven scope
 
 https://stackoverflow.com/questions/26975818/what-is-scope-under-dependency-in-pom-xml-for
-- maven war dependency, there be be a better solution
+[3] maven war dependency, there be be a better solution
 
 https://stackoverflow.com/questions/1769586/maven-war-dependency 
+
+[4] Java enum name in class file is in consistence.
+
+https://stackoverflow.com/questions/28982703/switch-causes-noclassdeffounderror-in-tomcat-using-undefined-inner-classes
+
+https://stackoverflow.com/questions/24473247/java-enum-noclassdeffounderror
+
+
