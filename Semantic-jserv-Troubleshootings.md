@@ -54,18 +54,17 @@ With help of the tomcat plugin, export the jar lib to jserv-sample lib.
 Note: Don't user eclipse export jar. The exported jar won't work.
 
 Error:
-![]()
+![jserv-sample sturcture](https://raw.githubusercontent.com/odys-z/semantic-jserv/master/docs/imgs/001-tut-jserv-sample.003.png)
 
-See similar report [
+![error](https://raw.githubusercontent.com/odys-z/semantic-jserv/master/docs/imgs/002-jserv-trouble-jsontoken.png)
+
+See similar reports [4].
 
 ================ deprecated 2019.3.6 ============================
 1. use "provide" scope,
 see pom.xml/denpency semantic.jserv
 2. export semantic.jserv.jar and include in bulid path/exports
 Use semantic.jserv/jserv-rt.jardesc (double click in Eclipse) to export the jar lib.
-![jserv-sample sturcture](https://raw.githubusercontent.com/odys-z/semantic-jserv/master/docs/imgs/001-tut-jserv-sample.003.png)
-
-![error](https://raw.githubusercontent.com/odys-z/semantic-jserv/master/docs/imgs/002-jserv-trouble-jsontoken.png)
 
 ### references:
 [1] similar issue
