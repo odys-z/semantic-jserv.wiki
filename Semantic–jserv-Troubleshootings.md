@@ -44,7 +44,7 @@ To understand the cause, you may read [a discussion about java synthetic class](
 
 And [it's not easy to workaround](https://stackoverflow.com/questions/24473247/java-enum-noclassdeffounderror) because jar packaging don't package the synthesized classes while war packing will packaging these class but into a different structure that can not been used as class lib by other web applications. 
 
-The are [similar trying](switch causes NoClassDefFoundError in tomcat using undefined inner classes) and even the [official maven Overlay plugin](https://maven.apache.org/plugins/maven-war-plugin/overlays.html) don't helped me.
+The are [similar trying](https://stackoverflow.com/questions/28982703/switch-causes-noclassdeffounderror-in-tomcat-using-undefined-inner-classes) and even the [official maven Overlay plugin](https://maven.apache.org/plugins/maven-war-plugin/overlays.html) don't helped me.
 
 FYI here is what I tried
 
