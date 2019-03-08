@@ -37,8 +37,18 @@ If this happend, you may probably needing to export a jar file for deploying dep
 
 Download semantic.jserv-x.x.x.jar from Maven or export one by yourself.
 
+### Final Solution
+Totally avoid using switch / case block on enum.
 
-### solution
+To understand the cause, you may read [a discussion about java synthetic class](https://stackoverflow.com/questions/1834632/java-enudm-and-additional-class-files).
+
+And [it's not easy to workaround](https://stackoverflow.com/questions/24473247/java-enum-noclassdeffounderror) because jar packaging don't package the synthesized classes while war packing will packaging these class but into a different structure that can not been used as class lib by other web applications. 
+
+The are [similar trying](switch causes NoClassDefFoundError in tomcat using undefined inner classes) and even the [official maven Overlay plugin](https://maven.apache.org/plugins/maven-war-plugin/overlays.html) don't helped me.
+
+FYI here is what I tried
+
+### Tried Solution 1
 Depend on WAR.
 
 1. package semantic.jserv to both jar and war.
@@ -62,7 +72,8 @@ Error:
 
 See similar reports [4].
 
-================ deprecated 2019.3.6 ============================
+### Tried Solution 2
+
 1. use "provide" scope,
 see pom.xml/denpency semantic.jserv
 2. export semantic.jserv.jar and include in bulid path/exports
