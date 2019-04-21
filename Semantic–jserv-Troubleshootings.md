@@ -11,6 +11,9 @@ Here is an example (context.xml):
   			username="user-name" password="*********" driverClassName="com.mysql.jdbc.Driver"
   			url="jdbc:mysql://...:3306/db-name?useSSL=true"
   			connectionProperties="useUnicode=yes;characterEncoding=utf8;autoReconnect=true;autoReconnectForPools=true" />
+      
+      <Parameter name="io.oz.root-key" value="*********"  override="false"/>
+
     </Context>
 
 #### SEVERE: Servlet.service() for servlet [io.odysz.semantic.jserv.R.SQuery] in context with path [/semantic.jserv] threw exception [Servlet execution threw an exception] with root cause
