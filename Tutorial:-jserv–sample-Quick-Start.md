@@ -94,14 +94,30 @@ Now, browsing the server's default url (index.html), will guid you to get the _E
 In the WEB-INF/dataset.xml, add a dataset query define like this (modify to adapt to your DB structure):
 
     <c>
-      	<sk>sys.menu.vue-sample</sk>
+        <sk>sys.menu.vue-sample</sk>
         <mysql>SELECT funcId, parentId, funcName, funcUrl href, isUsed sort, fullpath
                FROM a_sys_functions f order by f.fullpath
         </mysql>
         <s-tree>,a_sys_functions,funcId id,parentId,funcName title,,,false</s-tree>
     </c>
 
-And if your data base has some records can be load, the "jserv-sample/menu.sample" http get can get something like:
+And if your data base has some records can be load, the "htttp://.../jserv-sample/menu.sample?sk=sys.menu.vue-sample" http GET can get something like:
 
 ![jserv-sampl menu.sampl screen shot](https://raw.githubusercontent.com/odys-z/semantic-jserv/master/docs/imgs/001-tut-jserv-sample.001.png)
+
+## More Configuration
+
+All configure files locate in WEB-INF.
+
+### semantic-log.xml
+
+Jserv-sample using semantic.jserv to support user's action on db, all recorded as sql logs, in table a_logs. This semantics configure file is used to generate log ID and operator with operating time finger print.
+
+For more information, see semantic-DA HOWTO (TODO)
+
+### semantics.xml
+TODO
+
+### configs.xml
+Web application's configurations, e.g. session timeout, out plugins' configure path, etc.
 
