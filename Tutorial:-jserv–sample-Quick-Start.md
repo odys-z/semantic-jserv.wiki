@@ -1,4 +1,9 @@
+# Revision History
+
+This page is for v1.0, for newer version, see his [home page](https://odys-z.github.io)
+
 # Tutorial: Jserv-sample Quick Start
+
 This tutorial will guid you throug steps to start a semantic-jserv server.
 
 The environment is Eclipse IDE and Tomcat for servlet container.
